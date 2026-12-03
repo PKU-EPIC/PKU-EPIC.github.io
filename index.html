@@ -2060,7 +2060,7 @@
       <div class="main-content">
         <div class="main-selected">
           <div class="title" id="publications">
-            <span data-i18n="publications.title">Selected Publications</span>
+            <span>Publications</span>
             <br />
             <span
               style="
@@ -2074,7 +2074,14 @@
               author</span
             >
           </div>
-          <div class="selected-item">
+          <!-- Publications modes: tags from Feishu 1124; all modes show ten papers until expanded. -->
+          <nav class="publications-controls" aria-label="Publication views" hidden>
+            <div class="publication-modes">(<button type="button" data-publication-mode="selected" aria-pressed="true">show selected</button> / <button type="button" data-publication-mode="date" aria-pressed="false">show all by date</button> / <button type="button" data-publication-mode="topic" aria-pressed="false">show all by topic</button>)</div>
+            <div class="publication-years"><strong>Year:</strong> <a href="#publication-year-2026" data-publication-year="2026">2026</a> / <a href="#publication-year-2025" data-publication-year="2025">2025</a> / <a href="#publication-year-2024" data-publication-year="2024">2024</a> / <a href="#publication-year-2023" data-publication-year="2023">2023</a> / <a href="#publication-year-2022" data-publication-year="2022">2022</a> / <a href="#publication-year-2021-and-before" data-publication-year="2021 and before">2021 and before</a></div>
+            <div class="publication-topics"><strong>Research Topics:</strong> <a href="#publication-topic-embodied-large-models" data-publication-topic="Embodied Large Models">Embodied Large Models</a> / <a href="#publication-topic-dexterous-hands" data-publication-topic="Dexterous Hands">Dexterous Hands</a> / <a href="#publication-topic-manipulation" data-publication-topic="Manipulation">Manipulation</a> / <a href="#publication-topic-humanoid-robots" data-publication-topic="Humanoid Robots">Humanoid Robots</a> / <a href="#publication-topic-3d-vision-geometry" data-publication-topic="3D Vision & Geometry">3D Vision &amp; Geometry</a></div>
+          </nav>
+          <div class="publications-list" id="publication-list"><article class="publication-unit" id="publication-gif" data-publication-id="gif">
+<div class="selected-item">
             <img
               src="https://oss-cn-beijing.galbot.com/online/blog/100.jpg"
               alt=""
@@ -2118,11 +2125,9 @@
                 }
             </p>
           </pre>
-          <div class="selected-item">
-            <img
-              src="https://oss-cn-beijing.galbot.com/online/blog/99.png"
-              alt=""
-            />
+          </article>
+          <article class="publication-unit" id="publication-zeta" data-publication-id="zeta"><div class="selected-item">
+            <img src="https://oss-cn-beijing.galbot.com/online/blog/99.png" alt="">
             <div class="item-right">
               <div class="item-title">
                 ZETA: A Controlled Study of Zero-Shot Cross-Embodiment VLA
@@ -2138,21 +2143,21 @@
               <p class="red"><b>Spotlight</b></p>
               <div class="button">
                 <a href="https://arxiv.org/pdf/2609.02546">arXiv</a>
-                <!-- <a href="https://pku-epic.github.io/FoldNetXX/">Project</a> -->
-                <!-- <a
-                  id="WAM-TTTID"
-                  href="javascript:hideshow(document.getElementById('WAM-TTTID'),document.getElementById('WAM-TTTbibtex'));"
-                  class="bibtex"
-                  >bibtex</a
-                > -->
-              </div>
+
+
+              <a class="bibtex" id="publication-bibtex-zeta-toggle" href="javascript:hideshow(document.getElementById('publication-bibtex-zeta-toggle'),document.getElementById('publication-bibtex-zeta'));">bibtex</a></div>
             </div>
-          </div>
-          <div class="selected-item">
-            <img
-              src="https://oss-cn-beijing.galbot.com/online/blog/98.png"
-              alt=""
-            />
+          </div><pre class="publication-citation"><p id="publication-bibtex-zeta" style="font-size: 14px; display: none;">@misc{yan2026zetacontrolledstudyzeroshot,
+      title={ZETA: A Controlled Study of Zero-Shot Cross-Embodiment VLA Transfer for Tabletop Manipulation},
+      author={Mi Yan and Wenhao Zhang and Zhiqi Zhang and Yu Peng and Tangxinyu Wang and Lingfei Zhai and Jiayi Su and Shengliang Deng and Lin Peng and Yaowei Liu and Yuxing Chen and Zhiyuan Wei and Jilong Wang and Jiayi Chen and Jiangran Lyu and Zhizheng Zhang and He Wang},
+      year={2026},
+      eprint={2609.02546},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2609.02546},
+}</p></pre></article>
+          <article class="publication-unit" id="publication-kpgrasp" data-publication-id="kpgrasp"><div class="selected-item">
+            <img src="https://oss-cn-beijing.galbot.com/online/blog/98.png" alt="">
             <div class="item-right">
               <div class="item-title">
                 KPGrasp: Scalable Keypoint Flow Matching for Dexterous Grasp
@@ -2166,17 +2171,20 @@
               <p class="red"><b>Spotlight</b></p>
               <div class="button">
                 <a href="https://arxiv.org/pdf/2606.09314">arXiv</a>
-                <!-- <a href="https://pku-epic.github.io/FoldNetXX/">Project</a> -->
-                <!-- <a
-                  id="WAM-TTTID"
-                  href="javascript:hideshow(document.getElementById('WAM-TTTID'),document.getElementById('WAM-TTTbibtex'));"
-                  class="bibtex"
-                  >bibtex</a
-                > -->
-              </div>
+
+
+              <a href="https://yuansen-huang.github.io/KPGrasp-page/">Project</a><a class="bibtex" id="publication-bibtex-kpgrasp-toggle" href="javascript:hideshow(document.getElementById('publication-bibtex-kpgrasp-toggle'),document.getElementById('publication-bibtex-kpgrasp'));">bibtex</a></div>
             </div>
-          </div>
-          <div class="selected-item">
+          </div><pre class="publication-citation"><p id="publication-bibtex-kpgrasp" style="font-size: 14px; display: none;">@article{Huang_KPGrasp_Scalable_Keypoint_2026,
+author = {Huang, Yuansen and Chen, Jiayi and Liu, Haoran and Ke, Yubin and Han, Bing and Lyu, Jiangran and Yan, Mi and Yi, Li and Wang, He},
+doi = {10.48550/arXiv.2606.09314},
+journal = {arXiv},
+title = {{KPGrasp: Scalable Keypoint Flow Matching for Dexterous Grasp Generation}},
+url = {https://arxiv.org/abs/2606.09314},
+year = {2026}
+}</p></pre></article>
+          <article class="publication-unit" id="publication-foldnet-plus-plus" data-publication-id="foldnet-plus-plus">
+<div class="selected-item">
             <img
               src="https://oss-cn-beijing.galbot.com/online/blog/101.jpg"
               alt=""
@@ -2215,11 +2223,9 @@
                   }
             </p>
           </pre>
-          <div class="selected-item">
-            <img
-              src="https://oss-cn-beijing.galbot.com/online/blog/93.png"
-              alt=""
-            />
+          </article>
+          <article class="publication-unit" id="publication-wam-ttt" data-publication-id="wam-ttt"><div class="selected-item">
+            <img src="https://oss-cn-beijing.galbot.com/online/blog/93.png" alt="">
             <div class="item-right">
               <div class="item-title">
                 WAM-TTT: Steering World-Action Models by Watching Human Play at
@@ -2235,29 +2241,23 @@
               <p class="decs">CoRL 2026</p>
               <div class="button">
                 <a href="https://arxiv.org/abs/2607.06988">arXiv</a>
-                <a
-                  id="WAM-TTTID"
-                  href="javascript:hideshow(document.getElementById('WAM-TTTID'),document.getElementById('WAM-TTTbibtex'));"
-                  class="bibtex"
-                  >bibtex</a
-                >
-              </div>
+                <a id="WAM-TTTID" href="javascript:hideshow(document.getElementById('WAM-TTTID'),document.getElementById('WAM-TTTbibtex'));" class="bibtex">bibtex</a>
+              <a href="https://wam-ttt.github.io/">Project</a></div>
             </div>
-          </div>
-          <pre>
-            <p id="WAM-TTTbibtex" style="font-size:14px; display: none">
+          </div><pre>            <p id="WAM-TTTbibtex" style="font-size:14px; display: none">
                 @misc{feng2026wamtttsteeringworldactionmodels,
-                      title={WAM-TTT: Steering World-Action Models by Watching Human Play at Test Time}, 
+                      title={WAM-TTT: Steering World-Action Models by Watching Human Play at Test Time},
                       author={Yusen Feng and Bingchen Han and Jiangran Lyu and Kai Liu and Yixin Zheng and Yuxuan Wan and Weiheng Liu and Sun Han and Ruiqin Li and Yulong Zhang and Fangfu Liu and Xuesong Shi and Libin Liu and Yizhou Wang and Zhizheng Zhang and He Wang},
                       year={2026},
                       eprint={2607.06988},
                       archivePrefix={arXiv},
                       primaryClass={cs.RO},
-                      url={https://arxiv.org/abs/2607.06988}, 
+                      url={https://arxiv.org/abs/2607.06988},
                 }
             </p>
-          </pre>
-          <div class="selected-item">
+          </pre></article>
+          <article class="publication-unit" id="publication-span-nav" data-publication-id="span-nav">
+<div class="selected-item">
             <img
               class="lazy-load"
               src="https://oss-cn-beijing.galbot.com/online/blog/96.png"
@@ -2289,22 +2289,19 @@
           <pre>
             <p id="SPAN-NavBibtex" style="font-size:14px; display: none">
               @misc{liu2026spannavgeneralizedspatialawareness,
-                title={SPAN-Nav: Generalized Spatial Awareness for Versatile Vision-Language Navigation}, 
+                title={SPAN-Nav: Generalized Spatial Awareness for Versatile Vision-Language Navigation},
                 author={Jiahang Liu and Tianyu Xu and Jiawei Chen and Lu Yue and Jiazhao Zhang and Zhiyong Wang and Minghan Li and Qisheng Zhao and Anqi Li and Qi Su and Zhizheng Zhang and He Wang},
                 year={2026},
                 eprint={2603.09163},
                 archivePrefix={arXiv},
                 primaryClass={cs.RO},
-                url={https://arxiv.org/abs/2603.09163}, 
+                url={https://arxiv.org/abs/2603.09163},
               }
             </p>
           </pre>
-          <div class="selected-item">
-            <img
-              class="lazy-load"
-              src="https://oss-cn-beijing.galbot.com/online/blog/95.jpg"
-              alt=""
-            />
+          </article>
+          <article class="publication-unit" id="publication-humanoidndm" data-publication-id="humanoidndm"><div class="selected-item">
+            <img class="lazy-load" src="https://oss-cn-beijing.galbot.com/online/blog/95.jpg" alt="">
             <div class="item-right">
               <div class="item-title">
                 HumanoidNDM: Closing the Training-Deployment Gap of Motion
@@ -2316,21 +2313,20 @@
               </p>
               <p class="decs">CoRL 2026</p>
               <div class="button">
-                <!-- <a href="https://arxiv.org/pdf/2603.13832">arXiv</a>
-                <a
-                  href="https://github.com/JYChen18/Dexonomy/blob/main/getting_started/3_ADMM.md"
-                  >Project</a
-                >
-                <a
-                  id="GraspADMMID"
-                  href="javascript:hideshow(document.getElementById('GraspADMMID'),document.getElementById('GraspADMMbibtex'));"
-                  class="bibtex"
-                  >bibtex</a
-                > -->
-              </div>
+
+              <a href="https://arxiv.org/abs/2610.34126">arXiv</a><a href="https://pku-epic.github.io/HumanoidNDM/">Project</a><a class="bibtex" id="publication-bibtex-humanoidndm-toggle" href="javascript:hideshow(document.getElementById('publication-bibtex-humanoidndm-toggle'),document.getElementById('publication-bibtex-humanoidndm'));">bibtex</a></div>
             </div>
-          </div>
-          <div class="selected-item">
+          </div><pre class="publication-citation"><p id="publication-bibtex-humanoidndm" style="font-size: 14px; display: none;">@inproceedings{chen2026humanoidndm,
+  title     = {HumanoidNDM: Closing the Training-Deployment Gap of Motion
+               Tracking via Humanoid Neural Dynamics Model},
+  author    = {Chen, Chao and Wang, Zhenrong and Wang, Jilong and
+               Feng, Yusen and Lyu, Jiangran and Yi, Li and Wang, He},
+  booktitle = {Conference on Robot Learning},
+  year      = {2026},
+  url       = {https://pku-epic.github.io/HumanoidNDM}
+}</p></pre></article>
+          <article class="publication-unit" id="publication-infinidancerobot" data-publication-id="infinidancerobot">
+<div class="selected-item">
             <img
               class="lazy-load"
               src="https://oss-cn-beijing.galbot.com/online/blog/94.png"
@@ -2361,7 +2357,9 @@
               </div>
             </div>
           </div>
-          <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-unipart" data-publication-id="unipart">
+<div class="selected-item">
             <img
               class="lazy-load"
               src="https://oss-cn-beijing.galbot.com/online/blog/90.png"
@@ -2402,7 +2400,9 @@
               }
             </p>
           </pre>
-          <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-mm-nav" data-publication-id="mm-nav">
+<div class="selected-item">
             <img
               class="lazy-load"
               src="https://oss-cn-beijing.galbot.com/online/blog/91.png"
@@ -2441,10 +2441,9 @@
               }
             </p>
           </pre>
-          <details class="publications-toggle">
-            <summary>Show More</summary>
-            <div class="hidden-publications">
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-humantracker" data-publication-id="humantracker">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/teaser.png"
@@ -2480,17 +2479,19 @@
               <pre>
               <p id="HumanTrackerBibtex" style="font-size:14px; display: none">
                 @misc{liu2026humantrackercomprehensivehumanalignedmotion,
-                      title={HumanTracker: Towards Comprehensive and Human-Aligned Motion Tracking Benchmark}, 
+                      title={HumanTracker: Towards Comprehensive and Human-Aligned Motion Tracking Benchmark},
                       author={Dairu Liu and Zekun Qi and Jiayu Zeng and Ruixi Yu and Yu Guan and Yintianrun Zhang and Xuchuan Chen and Sikai Liang and Zekai Li and Chenghuai Lin and Xinqiang Yu and Wenyao Zhang and He Wang and Li Yi},
                       year={2026},
                       eprint={2608.13555},
                       archivePrefix={arXiv},
                       primaryClass={cs.RO},
-                      url={https://arxiv.org/abs/2608.13555}, 
+                      url={https://arxiv.org/abs/2608.13555},
                 }
               </p>
             </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-graspadmm" data-publication-id="graspadmm">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/89.png"
@@ -2524,17 +2525,19 @@
               <pre>
               <p id="GraspADMMbibtex" style="font-size:14px; display: none">
                 @misc{ruan2026graspadmmimprovingdexterousgrasp,
-                    title={GraspADMM: Improving Dexterous Grasp Synthesis via ADMM Optimization}, 
+                    title={GraspADMM: Improving Dexterous Grasp Synthesis via ADMM Optimization},
                     author={Liangwang Ruan and Jiayi Chen and He Wang and Baoquan Chen},
                     year={2026},
                     eprint={2603.13832},
                     archivePrefix={arXiv},
                     primaryClass={cs.RO},
-                    url={https://arxiv.org/abs/2603.13832}, 
+                    url={https://arxiv.org/abs/2603.13832},
               }
               </p>
             </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-learning-athletic-humanoid-tennis-skills" data-publication-id="learning-athletic-humanoid-tennis-skills">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/88.jpg"
@@ -2570,17 +2573,19 @@
               <pre>
               <p id="zhang2026learningathletichumanoidtennisbibtex" style="font-size:14px; display: none">
                 @misc{zhang2026learningathletichumanoidtennis,
-                  title={Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data}, 
+                  title={Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data},
                   author={Zhikai Zhang and Haofei Lu and Yunrui Lian and Ziqing Chen and Yun Liu and Chenghuai Lin and Han Xue and Zicheng Zeng and Zekun Qi and Shaolin Zheng and Qing Luan and Jingbo Wang and Junliang Xing and He Wang and Li Yi},
                   year={2026},
                   eprint={2603.12686},
                   archivePrefix={arXiv},
                   primaryClass={cs.RO},
-                  url={https://arxiv.org/abs/2603.12686}, 
+                  url={https://arxiv.org/abs/2603.12686},
                 }
               </p>
             </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-hdflow" data-publication-id="hdflow">
+<div class="selected-item">
                 <a
                   class="pub-video-link"
                   href="https://oss-cn-beijing.galbot.com/online/blog/hdflow_teaser.mp4"
@@ -2632,17 +2637,19 @@
               <pre>
             <p id="HDFlowbibtex" style="font-size:14px; display: none">
               @misc{gireesh2026hdflowhierarchicaldiffusionflowplanning,
-                title={HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Tasks}, 
+                title={HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Tasks},
                 author={Nandiraju Gireesh and Yuanliang Ju and Chaoyi Xu and Weiheng Liu and Yuxuan Wan and He Wang},
                 year={2026},
                 eprint={2605.04525},
                 archivePrefix={arXiv},
                 primaryClass={cs.RO},
-                url={https://arxiv.org/abs/2605.04525}, 
+                url={https://arxiv.org/abs/2605.04525},
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-limmt" data-publication-id="limmt">
+<div class="selected-item">
                 <img
                   src="https://oss-cn-beijing.galbot.com/online/blog/86.png"
                   alt=""
@@ -2680,46 +2687,9 @@
                 }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-            <img
-              src="https://oss-cn-beijing.galbot.com/online/blog/87.png"
-              alt=""
-            />
-            <div class="item-right">
-              <div class="item-title">
-                Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds
-              </div>
-              <p class="decs">
-                Xianzhe Fan, Shengliang Deng, Xiaoyang Wu, Yuxiang Lu, Zhuoling
-                Li, Mi Yan, Yujia Zhang, Zhizheng Zhang,
-                <b>He Wang</b>, Hengshuang Zhao†
-              </p>
-              <p class="decs">ICML 2026</p>
-              <div class="button">
-                <a href="https://arxiv.org/pdf/2602.00807">arXiv</a>
-                <a href="https://xianzhefan.github.io/Any3D-VLA.github.io/"
-                  >Project</a
-                >
-                <a
-                  id="Any3D-VLAID"
-                  href="javascript:hideshow(document.getElementById('Any3D-VLAID'),document.getElementById('Any3D-VLAbibtex'));"
-                  class="bibtex"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="Any3D-VLAbibtex" style="font-size:14px; display: none">
-                @article{fan2026any3d,
-                  title={Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds},
-                  author={Fan, Xianzhe and Deng, Shengliang and Wu, Xiaoyang and Lu, Yuxiang and Li, Zhuoling and Yan, Mi and Zhang, Yujia and Zhang, Zhizheng and Wang, He and Zhao, Hengshuang},
-                  journal={arXiv preprint arXiv:2602.00807},
-                  year={2026}
-                }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-lda-1b" data-publication-id="lda-1b">
+<div class="selected-item">
                 <img
                   src="https://oss-cn-beijing.galbot.com/online/blog/80.jpg"
                   alt=""
@@ -2760,7 +2730,9 @@
                 }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-emerging-extrinsic-dexterity" data-publication-id="emerging-extrinsic-dexterity">
+<div class="selected-item">
                 <img
                   src="https://oss-cn-beijing.galbot.com/online/blog/81.png"
                   alt=""
@@ -2793,17 +2765,19 @@
               <pre>
             <p id="Emergingbibtex" style="font-size:14px; display: none">
                 @misc{zheng2026emergingextrinsicdexteritycluttered,
-                      title={Emerging Extrinsic Dexterity in Cluttered Scenes via Dynamics-aware Policy Learning}, 
+                      title={Emerging Extrinsic Dexterity in Cluttered Scenes via Dynamics-aware Policy Learning},
                       author={Yixin Zheng and Jiangran Lyu and Yifan Zhang and Jiayi Chen and Mi Yan and Yuntian Deng and Xuesong Shi and Xiaoguang Zhao and Yizhou Wang and Zhizheng Zhang and He Wang},
                       year={2026},
                       eprint={2603.09882},
                       archivePrefix={arXiv},
                       primaryClass={cs.RO},
-                      url={https://arxiv.org/abs/2603.09882}, 
+                      url={https://arxiv.org/abs/2603.09882},
                 }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-stereovla" data-publication-id="stereovla">
+<div class="selected-item">
                 <img
                   src="https://oss-cn-beijing.galbot.com/online/blog/74.jpg"
                   alt=""
@@ -2843,7 +2817,9 @@
                 }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-humanoid-generative-pre-training" data-publication-id="humanoid-generative-pre-training">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/84.png"
@@ -2885,47 +2861,9 @@
                 }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-            <img
-              class="lazy-load"
-              src="https://oss-cn-beijing.galbot.com/online/blog/83.png"
-              alt=""
-            />
-            <div class="item-right">
-              <div class="item-title">
-                OctoNav: Towards Generalist Embodied Navigation
-              </div>
-              <p class="decs">
-                Chen Gao*, Liankai Jin*, Xingyu Peng*, Jiazhao Zhang, Yue Deng,
-                Annan Li, <b>He Wang</b>, Si Liu†
-              </p>
-              <p class="decs">CVPR 2026</p>
-              <div class="button">
-                <a href="https://arxiv.org/abs/2506.09839">arXiv</a>
-                <a href="https://buaa-colalab.github.io/OctoNav">Project</a>
-                <a
-                  id="OctoNavID"
-                  href="javascript:hideshow(document.getElementById('OctoNavID'),document.getElementById('OctoNavIDBibtex'))"
-                  class="bibtex"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="OctoNavIDBibtex" style="font-size:14px; display: none">
-                @misc{gao2025octonavgeneralistembodiednavigation,
-                      title={OctoNav: Towards Generalist Embodied Navigation}, 
-                      author={Chen Gao and Liankai Jin and Xingyu Peng and Jiazhao Zhang and Yue Deng and Annan Li and He Wang and Si Liu},
-                      year={2025},
-                      eprint={2506.09839},
-                      archivePrefix={arXiv},
-                      primaryClass={cs.CV},
-                      url={https://arxiv.org/abs/2506.09839}, 
-                }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-layered-4d-rotor-gaussian-splatting" data-publication-id="layered-4d-rotor-gaussian-splatting">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/82.png"
@@ -2966,7 +2904,9 @@
                 }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-cl3r" data-publication-id="cl3r">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/79.png"
@@ -3005,7 +2945,9 @@
                 }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-navgsim" data-publication-id="navgsim">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/78.jpg"
@@ -3037,17 +2979,19 @@
               <pre>
             <p id="NavGSimBibtex" style="font-size:14px; display: none">
                 @misc{liu2026navgsimhighfidelitygaussiansplatting,
-                    title={NavGSim: High-Fidelity Gaussian Splatting Simulator for Large-Scale Navigation}, 
+                    title={NavGSim: High-Fidelity Gaussian Splatting Simulator for Large-Scale Navigation},
                     author={Jiahang Liu and Yuanxing Duan and Jiazhao Zhang and Minghan Li and Shaoan Wang and Zhizheng Zhang and He Wang},
                     year={2026},
                     eprint={2603.15186},
                     archivePrefix={arXiv},
                     primaryClass={cs.RO},
-                    url={https://arxiv.org/abs/2603.15186}, 
+                    url={https://arxiv.org/abs/2603.15186},
                 }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-robust-differentiable-collision-detection-for-general-objects" data-publication-id="robust-differentiable-collision-detection-for-general-objects">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/73.png"
@@ -3087,7 +3031,9 @@
                 }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-urbanvla" data-publication-id="urbanvla">
+<div class="selected-item">
                 <img
                   src="https://oss-cn-beijing.galbot.com/online/blog/urbanvla.gif"
                   alt=""
@@ -3127,7 +3073,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-trackvla-plus-plus" data-publication-id="trackvla-plus-plus">
+<div class="selected-item">
                 <img
                   src="https://oss-cn-beijing.galbot.com/online/blog/trackvla.gif"
                   alt=""
@@ -3162,54 +3110,15 @@
             <p id="TrackVLA++bibtex" style="font-size:14px; display: none;max-width: 1400px;">
             @article{2025TrackVLA,
               title={TrackVLA++: Unleashing Reasoning and Memory Capabilities in VLA Models for Embodied Visual Tracking},
-              author={ Liu, Jiahang  and  Qi, Yunpeng  and  Zhang, Jiazhao  and  Li, Minghan  and  Wang, Shaoan  and  
+              author={ Liu, Jiahang  and  Qi, Yunpeng  and  Zhang, Jiazhao  and  Li, Minghan  and  Wang, Shaoan  and
               Wu, Kui  and  Ye, Hanjing  and  Zhang, Hong  and  Chen, Zhibo  and  Zhong, Fangwei },
               year={2025},
             }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-            <img
-              src="https://oss-cn-beijing.galbot.com/online/blog/76.jpg"
-              alt=""
-            />
-            <div class="item-right">
-              <div class="item-title">
-                Track Any Motions under Any Disturbances
-              </div>
-              <p class="decs">
-                Zhikai Zhang*, Jun Guo*, Chao Chen, Jilong Wang, Chenghuai Lin,
-                Yunrui Lian, HanXue, Zhenrong Wang, Maoqi Liu, Jiangran Lyu,
-                Huaping Liu, <b>He Wang</b>, Li Yi<span>&#8224;</span>
-              </p>
-              <p class="decs">ICRA 2026</p>
-              <div class="button">
-                <a href="https://arxiv.org/abs/2509.13833">arXiv</a>
-                <a href="https://zzk273.github.io/Any2Track/">Project</a>
-                <a
-                  id="5trackmotionsdisturbancesID"
-                  href="javascript:hideshow(document.getElementById('5trackmotionsdisturbancesID'),document.getElementById('5trackmotionsdisturbancesbibtex'))"
-                  class="bibtex"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="5trackmotionsdisturbancesbibtex" style="font-size:14px; display: none;max-width: 1400px;">
-            @misc{zhang2025trackmotionsdisturbances,
-              title={Track Any Motions under Any Disturbances}, 
-              author={Zhikai Zhang and Jun Guo and Chao Chen and Jilong Wang and Chenghuai Lin and Yunrui Lian and
-              Han Xue and Zhenrong Wang and Maoqi Liu and Jiangran Lyu and Huaping Liu and He Wang and Li Yi},
-              year={2025},
-              eprint={2509.13833},
-              archivePrefix={arXiv},
-              primaryClass={cs.RO},
-              url={https://arxiv.org/abs/2509.13833}, 
-            }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-omnispatial" data-publication-id="omnispatial">
+<div class="selected-item">
                 <img
                   src="https://oss-cn-beijing.galbot.com/online/blog/omni_spatial.jpg"
                   alt=""
@@ -3247,7 +3156,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-embodied-navigation-foundation-model" data-publication-id="embodied-navigation-foundation-model">
+<div class="selected-item">
                 <img
                   src="https://oss-cn-beijing.galbot.com/online/blog/navfom.gif"
                   alt=""
@@ -3280,52 +3191,16 @@
             <p id="article-Embodied" style="font-size:14px; display: none">
             @article{zhang2025embodied,
               title={Embodied navigation foundation model},
-              author={Zhang, Jiazhao and Li, Anqi and Qi, Yunpeng and Li, Minghan and Liu, Jiahang and 
+              author={Zhang, Jiazhao and Li, Anqi and Qi, Yunpeng and Li, Minghan and Liu, Jiahang and
               Wang, Shaoan and Liu, Haoran and Zhou, Gengze and Wu, Yuze and Li, Xingxing and others},
               journal={arXiv preprint arXiv:2509.12129},
               year={2025}
             }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-            <a href="https://oss-cn-beijing.galbot.com/online/blog/DexNDM.mp4">
-              <img class="play" src="./assets/play1.png" alt="" />
-              <img
-                class="lazy-load"
-                src="https://oss-cn-beijing.galbot.com/online/blog/DexNDM.jpg"
-                alt=""
-              />
-            </a>
-            <div class="item-right">
-              <div class="item-title">
-                DexNDM: Closing the Reality Gap for Dexterous In-Hand Rotation
-                via Joint-Wise Neural Dynamics Model
-              </div>
-              <p>Xueyi Liu, <b>He Wang</b>, Li Yi†</p>
-              <p class="decs">ICLR 2026</p>
-
-              <div class="button">
-                <a href="https://arxiv.org/pdf/2510.08556">arXiv</a>
-                <a href="https://meowuu7.github.io/DexNDM/">Project</a>
-                <a
-                  id="2025DexNDMID"
-                  href="javascript:hideshow(document.getElementById('2025DexNDMID'),document.getElementById('article-2025DexNDM'))"
-                  class="bibtex"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="article-2025DexNDM" style="font-size:14px; display: none">
-            @article{2025DexNDM,
-              title={DexNDM: Closing the Reality Gap for Dexterous In-Hand Rotation via Joint-Wise Neural Dynamics Model},
-              author={ Liu, Xueyi  and  Wang, He  and  Yi, Li },
-              year={2025},
-            }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-foldnet" data-publication-id="foldnet">
+<div class="selected-item">
                 <img
                   src="https://oss-cn-beijing.galbot.com/online/blog/75.jpg"
                   alt=""
@@ -3354,8 +3229,8 @@
             <p id="article-FoldNet" style="font-size:14px; display: none">
             @misc{chen2025foldnetlearninggeneralizableclosedloop,
               author={Chen, Yuxing and Xiao, Bowen and Wang, He},
-              journal={IEEE Robotics and Automation Letters}, 
-              title={FoldNet: Learning Generalizable Closed-Loop Policy for Garment Folding via Keypoint-Driven Asset and Demonstration Synthesis}, 
+              journal={IEEE Robotics and Automation Letters},
+              title={FoldNet: Learning Generalizable Closed-Loop Policy for Garment Folding via Keypoint-Driven Asset and Demonstration Synthesis},
               year={2026},
               volume={},
               number={},
@@ -3366,65 +3241,9 @@
             }
             </p>
           </pre>
-
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/72.jpg"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    Unleashing Humanoid Reaching Potential via Real-world-Ready
-                    Skill Space
-                  </div>
-                  <p>
-                    Zhikai Zhang*, Chao Chen*, Han Xue*, Jilong Wang, Sikai
-                    Liang, Yun Liu, Zongzhang Zhang, <b>He Wang</b>, Li Yi<span
-                      >&#8224;</span
-                    >
-                  </p>
-                  <p class="decs">RA-L</p>
-                  <div class="button">
-                    <a href="https://arxiv.org/abs/2505.10918">arXiv</a>
-                    <a href="https://zzk273.github.io/R2S2">Project</a>
-                    <a
-                      id="UnleashingID"
-                      href="javascript:hideshow(document.getElementById('UnleashingID'),document.getElementById('article-Unleashing'))"
-                      class="bibtex"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="article-Unleashing" style="font-size:14px; display: none">
-            @article{DBLP:journals/corr/abs-2505-10918,
-              author= {Zhikai Zhang and
-                              Chao Chen and
-                              Han Xue and
-                              Jilong Wang and
-                              Sikai Liang and
-                              Yun Liu and
-                              Zongzhang Zhang and
-                              He Wang and
-                              Li Yi},
-              title= {Unleashing Humanoid Reaching Potential via Real-world-Ready Skill
-                              Space},
-              journal= {CoRR},
-              volume= {abs/2505.10918},
-              year= {2025},
-              url= {https://doi.org/10.48550/arXiv.2505.10918},
-              doi= {10.48550/ARXIV.2505.10918},
-              eprinttype= {arXiv},
-              eprint= {2505.10918},
-              timestamp= {Sun, 29 Jun 2025 10:28:00 +0200},
-              biburl= {https://dblp.org/rec/journals/corr/abs-2505-10918.bib},
-              bibsource= {dblp computer science bibliography, https://dblp.org}
-            }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-sofar" data-publication-id="sofar">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/71.jpg"
@@ -3467,49 +3286,9 @@
             }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/70.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    Advancing general robotic manipulation with multimodal
-                    foundation models: Anembodied Al paradigm
-                  </div>
-                  <p>
-                    Shifeng Huang, <b>He Wang</b>, Xing Zhou, Wenkai Chen,
-                    Haibin Yang, Jianwei Zhang†
-                  </p>
-                  <p class="decs">SCIENCE CHINA Technological Sciences</p>
-                  <div class="button">
-                    <a
-                      href="https://link.springer.com/article/10.1007/s11431-024-2910-3#citeas"
-                      >arXiv</a
-                    >
-                    <a
-                      id="AdvancingID"
-                      href="javascript:hideshow(document.getElementById('AdvancingID'),document.getElementById('article-AdvancingID'))"
-                      class="bibtex"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="article-AdvancingID" style="font-size:14px; display: none">
-            @article{2025Advancing,
-            title={Advancing general robotic manipulation with multimodal foundation models: An embodied AI paradigm},
-            author={ Huang, Shifeng  and  Wang, He  and  Zhou, Xing  and  Chen, Wenkai  and  Yang, Haibin  and  Zhang, Jianwei },
-            journal={Science China Technological Sciences},
-            volume={68},
-            number={5},
-            year={2025},
-          }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-trackvla" data-publication-id="trackvla">
+<div class="selected-item">
                 <a
                   class="pub-video-link"
                   href="https://oss-cn-beijing.galbot.com/online/blog/trackvla1.mp4"
@@ -3570,7 +3349,9 @@
           }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-fetchbot" data-publication-id="fetchbot">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/69.gif"
@@ -3610,7 +3391,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-graspvla" data-publication-id="graspvla">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/68.jpg"
@@ -3644,7 +3427,7 @@
               <pre>
             <p id="article-grasp-vla" style="font-size:14px; display: none">
             @article{deng2025graspvla,
-                title={GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data}, 
+                title={GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data},
                 author={Shengliang Deng and Mi Yan and Songlin Wei and Haixin Ma and Yuxin Yang and Jiayi Chen and Zhiqi Zhang and Taoyu Yang and Xuheng Zhang and Wenhao Zhang and Heming Cui and Zhizheng Zhang and He Wang},
                 year={2025},
                 eprint={2505.03233},
@@ -3654,7 +3437,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-dexvlg" data-publication-id="dexvlg">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/67.png"
@@ -3688,17 +3473,19 @@
               <pre>
             <p id="dexvlg" style="font-size:14px; display: none">
               @misc{he2025dexvlgdexterousvisionlanguagegraspmodel,
-                title={DexVLG: Dexterous Vision-Language-Grasp Model at Scale}, 
+                title={DexVLG: Dexterous Vision-Language-Grasp Model at Scale},
                 author={Jiawei He and Danshi Li and Xinqiang Yu and Zekun Qi and Wenyao Zhang and Jiayi Chen and Zhaoxiang Zhang and Zhizheng Zhang and Li Yi and He Wang},
                 year={2025},
                 eprint={2507.02747},
                 archivePrefix={arXiv},
                 primaryClass={cs.CV},
-                url={https://arxiv.org/abs/2507.02747}, 
+                url={https://arxiv.org/abs/2507.02747},
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-dywa" data-publication-id="dywa">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/66.gif"
@@ -3734,10 +3521,12 @@
                 author={Lyu, Jiangran and Li, Ziming and Shi, Xuesong and Xu, Chaoyi and Wang, Yizhou and Wang, He},
                 journal={arXiv preprint arXiv:2503.16806},
                 year={2025}
-              } 
+              }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-robohanger" data-publication-id="robohanger">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/65.gif"
@@ -3770,17 +3559,19 @@
               <pre>
             <p id="robohanger" style="font-size:14px; display: none">
               @misc{chen2025robohangerlearninggeneralizablerobotic,
-                title={RoboHanger: Learning Generalizable Robotic Hanger Insertion for Diverse Garments}, 
+                title={RoboHanger: Learning Generalizable Robotic Hanger Insertion for Diverse Garments},
                 author={Yuxing Chen and Songlin Wei and Bowen Xiao and Jiangran Lyu and Jiayi Chen and Feng Zhu and He Wang},
                 year={2025},
                 eprint={2412.01083},
                 archivePrefix={arXiv},
                 primaryClass={cs.RO},
-                url={https://arxiv.org/abs/2412.01083}, 
-              } 
+                url={https://arxiv.org/abs/2412.01083},
+              }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-dexonomy" data-publication-id="dexonomy">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/64.png"
@@ -3815,7 +3606,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-uni-navid" data-publication-id="uni-navid">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/63.png"
@@ -3847,55 +3640,16 @@
               <pre>
             <p id="Uni-NaVidbibtex" style="font-size:14px; display: none">
               @misc{zhang2024uninavid,
-                title={Uni-NaVid: A Video-based Vision-Language-Action Model for Unifying Embodied Navigation Tasks}, 
+                title={Uni-NaVid: A Video-based Vision-Language-Action Model for Unifying Embodied Navigation Tasks},
                 author={Jiazhao Zhang and Kunyu Wang and Shaoan Wang and Minghan Li and Haoran Liu and Songlin Wei and Zhongyuan Wang and Zhizheng Zhang and He Wang},
                 year={2024},
                 journal = {arXiv preprint arXiv:2412.06224}
               }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/62.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    Make a Donut: Hierarchical EMD-Space Planning for Zero-Shot
-                    Deformable Manipulation with Tools
-                  </div>
-                  <p>
-                    Yang You, Bokui Shen, Congyue Deng, Haoran Geng, Songlin
-                    Wei,
-                    <b>He Wang</b>, Leonidas J. Guibas†
-                  </p>
-                  <p class="decs">RA-L 2025</p>
-                  <div class="button">
-                    <a href="https://arxiv.org/abs/2311.02787">arXiv</a>
-                    <a href="https://qq456cvb.github.io/projects/donut/"
-                      >Project</a
-                    >
-                    <a
-                      id="MakeADonutID"
-                      href="javascript:hideshow(document.getElementById('MakeADonutID'),document.getElementById('MakeADonutbibtex'))"
-                      class="bibtex"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="MakeADonutbibtex" style="font-size:14px; display: none">
-              @article{you2023make,
-                title={Make a Donut: Language-Guided Hierarchical EMD-Space Planning for Zero-shot Deformable Object Manipulation},
-                author={You, Yang and Shen, Bokui and Deng, Congyue and Geng, Haoran and Wang, He and Guibas, Leonidas},
-                journal={arXiv preprint arXiv:2311.02787},
-                year={2023}
-              }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-code-as-monitor" data-publication-id="code-as-monitor">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/61.png"
@@ -3937,51 +3691,9 @@
             }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/60.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    MobileH2R: Learning Generalizable Human to Mobile Robot
-                    Handover Exclusively from Scalable and Diverse Synthetic
-                    Data
-                  </div>
-                  <p>
-                    Zifan Wang*, Ziqing Chen*, Junyu Chen*, Jilong Wang, Yuxin
-                    Yang, Yunze Liu, Xueyi Liu, <b>He Wang</b>, Li Yi<span
-                      >&#8224;</span
-                    >
-                  </p>
-                  <p class="decs">CVPR 2025</p>
-                  <div class="button">
-                    <a href="https://arxiv.org/abs/2501.04595">arXiv</a>
-                    <a href="https://mobile.github.io/">Project</a>
-                    <a
-                      id="MobileH2RID"
-                      href="javascript:hideshow(document.getElementById('MobileH2RID'),document.getElementById('MobileH2Rbibtex'))"
-                      class="bibtex"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="MobileH2Rbibtex" style="font-size:14px; display: none">
-              @misc{wang2025mobileh2rlearninggeneralizablehuman,
-                  title={MobileH2R: Learning Generalizable Human to Mobile Robot Handover Exclusively from Scalable and Diverse Synthetic Data}, 
-                  author={Zifan Wang and Ziqing Chen and Junyu Chen and Jilong Wang and Yuxin Yang and Yunze Liu and Xueyi Liu and He Wang and Li Yi},
-                  year={2025},
-                  eprint={2501.04595},
-                  archivePrefix={arXiv},
-                  primaryClass={cs.RO},
-                  url={https://arxiv.org/abs/2501.04595}, 
-            }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-gapartmanip" data-publication-id="gapartmanip">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/58.png"
@@ -4022,7 +3734,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-bodex" data-publication-id="bodex">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/57.png"
@@ -4057,7 +3771,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-navid-4d" data-publication-id="navid-4d">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/56.png"
@@ -4093,13 +3809,15 @@
             <p id="NaVid-4Dbibtex" style="font-size:14px; display: none">
                @inproceedings{liu2025navid4d,
                   title={NaVid-4D: Unleashing Spatial Intelligence in Egocentric RGB-D Videos for Vision-and-Language Navigation},
-                  author={Liu, Haoran and Wan, Weikang and Yu, Xiqian and Li, Minghan and Zhang, Jiazhao and Zhao, 
+                  author={Liu, Haoran and Wan, Weikang and Yu, Xiqian and Li, Minghan and Zhang, Jiazhao and Zhao,
                   Bo and Chen, Zhibo and Wang, Zhongyuan and Zhang, Zhizheng and Wang, He},
                   booktitle={2025 IEEE International Conference on Robotics and Automation (ICRA)}
                 }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-quadwbg" data-publication-id="quadwbg">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/55.png"
@@ -4135,7 +3853,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-watch-less-feel-more" data-publication-id="watch-less-feel-more">
+<div class="selected-item">
                 <a
                   class="pub-video-link"
                   href="https://oss-cn-beijing.galbot.com/online/video/watchLess.mp4"
@@ -4195,7 +3915,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-w-controluda" data-publication-id="w-controluda">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/54.jpg"
@@ -4240,7 +3962,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-towards-robust-probabilistic-modeling" data-publication-id="towards-robust-probabilistic-modeling">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/53.jpg"
@@ -4282,7 +4006,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-d3roma" data-publication-id="d3roma">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/49.png"
@@ -4323,7 +4049,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-dexgraspnet-2-0" data-publication-id="dexgraspnet-2-0">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/50.png"
@@ -4363,45 +4091,9 @@
             }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/51.jpg"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    RAM: Retrieval-Based Affordance Transfer for Generalizable
-                    Zero-Shot Robotic Manipulation
-                  </div>
-                  <p>
-                    Yuxuan Kuang*, Junjie Ye*, Haoran Geng*, Jiageng Mao,
-                    Congyue Deng, Leonidas J. Guibas, <b>He Wang</b>, Yue Wang†
-                  </p>
-                  <p class="decs">CoRL 2024</p>
-                  <div class="button">
-                    <a href="https://arxiv.org/abs/2407.04689">arXiv</a>
-                    <a href="https://yxkryptonite.github.io/RAM/">Project</a>
-                    <a
-                      id="RAMID"
-                      href="javascript:hideshow(document.getElementById('RAMID'),document.getElementById('RAMBibtex'))"
-                      class="bibtex"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="RAMBibtex" style="font-size:14px; display: none">
-             @article{kuang2024ram,
-              title={RAM: Retrieval-Based Affordance Transfer for Generalizable Zero-Shot Robotic Manipulation},
-              author={Kuang, Yuxuan and Ye, Junjie and Geng, Haoran and Mao, Jiageng and Deng, Congyue and Guibas, Leonidas and Wang, He and Wang, Yue},
-              journal={arXiv preprint arXiv:2407.04689},
-              year={2024}
-            }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-scissorbot" data-publication-id="scissorbot">
+<div class="selected-item">
                 <a
                   class="pub-video-link"
                   href="https://oss-cn-beijing.galbot.com/online/video/scissorbot_1.mp4"
@@ -4450,14 +4142,16 @@
               </div>
               <pre>
             <p id="ScissorBotBibtex" style="font-size:14px; display: none">
-             @inproceedings{lyuscissorbot, 
-                title =     {ScissorBot: Learning Generalizable Scissor Skill for Paper Cutting via Simulation, Imitation, and Sim2Real}, 
+             @inproceedings{lyuscissorbot,
+                title =     {ScissorBot: Learning Generalizable Scissor Skill for Paper Cutting via Simulation, Imitation, and Sim2Real},
                 author =    {Lyu, Jiangran and Chen, Yuxing and Du, Tao and Zhu, Feng and Liu, Huiquan and Wang, Yizhou and Wang, He},
                 booktitle=  {8th Annual Conference on Robot Learning}
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-task-oriented-dexterous-grasp-synthesis" data-publication-id="task-oriented-dexterous-grasp-synthesis">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/46.png"
@@ -4500,7 +4194,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-open6dor" data-publication-id="open6dor">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/47.png"
@@ -4537,8 +4233,8 @@
             <p id="Open6DORBibtex" style="font-size:14px; display: none">
             @INPROCEEDINGS{10802733,
               author={Ding, Yufei and Geng, Haoran and Xu, Chaoyi and Fang, Xiaomeng and Zhang, Jiazhao and Wei, Songlin and Dai, Qiyu and Zhang, Zhizheng and Wang, He},
-              booktitle={2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}, 
-              title={Open6DOR: Benchmarking Open-instruction 6-DoF Object Rearrangement and A VLM-based Approach}, 
+              booktitle={2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+              title={Open6DOR: Benchmarking Open-instruction 6-DoF Object Rearrangement and A VLM-based Approach},
               year={2024},
               volume={},
               number={},
@@ -4548,7 +4244,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-navid" data-publication-id="navid">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/1.png"
@@ -4591,7 +4289,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-sage" data-publication-id="sage">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/2.png"
@@ -4630,60 +4330,13 @@
               year={2023},
               eprint={2312.01307},
               archivePrefix={arXiv},
-              primaryClass={cs.RO} 
+              primaryClass={cs.RO}
             }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/3.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    Enhancing Generalizable 6D Pose Tracking of an In-Hand
-                    Object with Tactile Sensing
-                  </div>
-                  <p>
-                    Yun Liu*, Xiaomeng Xu*, Weihang Chen, Haocheng Yuan,
-                    <b>He Wang</b>, Jing Xu, Rui Chen, Li Yi<span>&#8224;</span>
-                  </p>
-                  <p class="decs">RA-L</p>
-                  <div class="button">
-                    <a href="https://arxiv.org/abs/2210.04026" class="arXiv"
-                      >arXiv</a
-                    >
-                    <a
-                      href="https://github.com/leolyliu/TEG-Track"
-                      class="project"
-                      >Project</a
-                    >
-                    <a
-                      id="EnhancingID"
-                      href="javascript:hideshow(document.getElementById('EnhancingID'),document.getElementById('EnhancingBibtex'))"
-                      class="bibtex"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="EnhancingBibtex" style="font-size:14px; display: none">
-            @ARTICLE{10333330,
-              author={Liu, Yun and Xu, Xiaomeng and Chen, Weihang and Yuan, Haocheng and Wang, He and Xu, Jing and Chen, Rui and Yi, Li},
-              journal={IEEE Robotics and Automation Letters}, 
-              title={Enhancing Generalizable 6D Pose Tracking of an In-Hand Object With Tactile Sensing}, 
-              year={2024},
-              volume={9},
-              number={2},
-              pages={1106-1113},
-              keywords={Visualization;Kinematics;Sensor fusion;Tracking;Three-dimensional displays;Tactile sensors;Visualization;Robot kinematics;Force and tactile sensing;sensor fusion;visual tracking},
-              doi={10.1109/LRA.2023.3337690}
-            }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-maskclustering" data-publication-id="maskclustering">
+<div class="selected-item">
                 <a
                   class="pub-video-link"
                   href="https://oss-cn-beijing.galbot.com/online/video/maskcluster.mp4"
@@ -4737,8 +4390,8 @@
             <p id="MaskClusteringBibtex" style="font-size:14px; display: none">
             @INPROCEEDINGS{10658542,
               author={Yan, Mi and Zhang, Jiazhao and Zhu, Yan and Wang, He},
-              booktitle={2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, 
-              title={MaskClustering: View Consensus Based Mask Graph Clustering for Open-Vocabulary 3D Instance Segmentation}, 
+              booktitle={2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+              title={MaskClustering: View Consensus Based Mask Graph Clustering for Open-Vocabulary 3D Instance Segmentation},
               year={2024},
               volume={},
               number={},
@@ -4748,47 +4401,9 @@
             }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-            <img class="lazy-load" src="./assets/5.png" alt="" />
-            <div class="item-right">
-              <div class="item-title">
-                Category-Level Multi-Part Multi-Joint 3D Shape Assembly
-              </div>
-              <p>
-                Yichen Li<span>&#8224;</span> ,Kaichun Mo, Yueqi Duan ,
-                <b>He Wang</b>, Jiequan Zhang, Lin Shao, Wojciech Matusik,
-                
-              </p>
-              <p class="decs">CVPR 2024</p>
-              <div class="button">
-                <a href="https://arxiv.org/abs/2303.06163" class="arXiv"
-                  >arXiv</a
-                >
-                <a
-                  href="https://people.csail.mit.edu/yichenl/projects/joint/"
-                  class="project"
-                  >Project</a
-                >
-                <a
-                  id="Category-a"
-                  href="javascript:hideshow(document.getElementById('Category-a'),document.getElementById('Category'))"
-                  class="bibtex"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="Category" style="font-size:14px; display: none">
-            @article{li2020impartass,
-              title={Learning 3D Part Assembly from a Single Image},
-              author={Li, Yichen and Mo, Kaichun and Shao, Lin and Sung, Minghyuk and Guibas, Leonidas},
-              journal={European conference on computer vision (ECCV 2020)},
-              year={2020}
-            }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-stopnet" data-publication-id="stopnet">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/6.png"
@@ -4834,7 +4449,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-gamma" data-publication-id="gamma">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/7.png"
@@ -4870,7 +4487,7 @@
               <pre>
             <p id="GAMMA" style="font-size:14px; display: none">
             @misc{zhang2023gamma,
-              title={GAMMA: Graspability-Aware Mobile MAnipulation Policy Learning based on Online Grasping Pose Fusion}, 
+              title={GAMMA: Graspability-Aware Mobile MAnipulation Policy Learning based on Online Grasping Pose Fusion},
               author={Jiazhao Zhang and Nandiraju Gireesh and Jilong Wang and Xiaomeng Fang and Chaoyi Xu and Weiguang Chen and Liu Dai and He Wang},
               year={2023},
               eprint={2309.15459},
@@ -4879,7 +4496,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-asgrasp" data-publication-id="asgrasp">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/8.png"
@@ -4924,7 +4543,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-unidexgrasp-plus-plus" data-publication-id="unidexgrasp-plus-plus">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/9.png"
@@ -4965,11 +4586,13 @@
               title={UniDexGrasp++: Improving Dexterous Grasping Policy Learning via Geometry-aware Curriculum and Iterative Generalist-Specialist Learning},
               author={Wan, Weikang and Geng, Haoran and Liu, Yun and Shan, Zikang and Yang, Yaodong and Yi, Li and Wang, He},
               journal={arXiv preprint arXiv:2304.00464},
-              year={2023} 
+              year={2023}
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-gapartnet" data-publication-id="gapartnet">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/10.png"
@@ -5011,7 +4634,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-3d-aware-object-goal-navigation" data-publication-id="3d-aware-object-goal-navigation">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/11.png"
@@ -5051,7 +4676,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-unidexgrasp" data-publication-id="unidexgrasp">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/12.png"
@@ -5093,7 +4720,9 @@
               }
             </p >
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-partmanip" data-publication-id="partmanip">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/13.png"
@@ -5130,7 +4759,9 @@
               }
             </p >
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-delving-into-discrete-normalizing-flows" data-publication-id="delving-into-discrete-normalizing-flows">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/14.png"
@@ -5167,7 +4798,9 @@
             }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-diga" data-publication-id="diga">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/15.png"
@@ -5204,32 +4837,9 @@
               }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/16.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    Adaptive Zone-aware Hierarchical Planner for Vision-Language
-                    Navigation
-                  </div>
-                  <p>
-                    Chen Gao, Xingyu Peng, Mi Yan,
-                    <b>He Wang</b>, Lirong Yang, Haibing Ren, Hongsheng Li, Si
-                    Liu<span>&#8224;</span>
-                  </p>
-                  <p class="decs">CVPR 2023</p>
-                  <div class="button">
-                    <a
-                      href="https://openaccess.thecvf.com/content/CVPR2023/papers/Gao_Adaptive_Zone-Aware_Hierarchical_Planner_for_Vision-Language_Navigation_CVPR_2023_paper.pdf"
-                      >paper</a
-                    >
-                  </div>
-                </div>
-              </div> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-dexgraspnet" data-publication-id="dexgraspnet">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/17.png"
@@ -5272,7 +4882,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-graspnerf" data-publication-id="graspnerf">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/18.png"
@@ -5309,7 +4921,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-a-laplace-inspired-distribution" data-publication-id="a-laplace-inspired-distribution">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/19.png"
@@ -5351,41 +4965,9 @@
               }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-            <img class="lazy-load" src="./assets/20.png" alt="" />
-            <div class="item-right">
-              <div class="item-title">
-                Self-Supervised Category-Level Articulated Object Pose
-                Estimation with Part-Level SE(3) Equivariance
-              </div>
-              <p>
-                Xueyi Liu, Ji Zhang, Ruizhen Hu, Haibin Huang,
-                <b>He Wang</b>, Li Yi
-              </p>
-              <p class="decs">ICLR 2023</p>
-              <div class="button">
-                <a href="https://openreview.net/forum?id=20GtJ6hIaPA">Paper</a>
-                <a
-                  id="SE3Art-a"
-                  href="javascript:hideshow(document.getElementById('SE3Art-a'),document.getElementById('SE3Art'))"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="SE3Art" style="font-size:14px; display: none">
-              @inproceedings{
-                liu2023selfsupervised,
-                title={Self-Supervised Category-Level Articulated Object Pose Estimation with Part-Level {SE}(3) Equivariance},
-                author={Xueyi Liu and Ji Zhang and Ruizhen Hu and Haibin Huang and He Wang and Li Yi},
-                booktitle={The Eleventh International Conference on Learning Representations },
-                year={2023},
-                url={https://openreview.net/forum?id=20GtJ6hIaPA}
-              }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-tracking-and-reconstructing-hand-object-interactions" data-publication-id="tracking-and-reconstructing-hand-object-interactions">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/21.png"
@@ -5425,30 +5007,9 @@
               }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/22.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    ASRO-DIO: Active Subspace Random Optimization Based Depth
-                    Inertial Odometry
-                  </div>
-                  <p>
-                    Jiazhao Zhang, Yijie Tang,
-                    <b>He Wang</b>, Kai Xu<span>&#8224;</span>
-                  </p>
-                  <p class="decs">IEEE Transactions on Robotics (T-RO)</p>
-                  <div class="button">
-                    <a href="https://kevinkaixu.net/papers/zhang_tro22_asro.pdf"
-                      >Paper</a
-                    >
-                  </div>
-                </div>
-              </div> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-domain-randomization-enhanced-depth-simulation" data-publication-id="domain-randomization-enhanced-depth-simulation">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/23.png"
@@ -5488,7 +5049,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-learning-category-level-generalizable-object-manipulation-policy" data-publication-id="learning-category-level-generalizable-object-manipulation-policy">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/24.png"
@@ -5559,7 +5122,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-fishermatch" data-publication-id="fishermatch">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/25.png"
@@ -5600,7 +5165,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-projective-manifold-gradient-layer" data-publication-id="projective-manifold-gradient-layer">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/26.png"
@@ -5640,181 +5207,9 @@
               }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/27.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    ADeLA: Automatic Dense Labeling with Attention for Viewpoint
-                    Adaptation in Semantic Segmentation
-                  </div>
-                  <p>
-                    Yanchao Yang<span>*&#8224;</span>, Hanxiang Ren*,
-                    <b>He Wang</b>, Bokui Shen, Qingnan Fan, Youyi
-                    Zheng<span>&#8224;</span>, C Karen Liu, Leonidas J. Guibas
-                  </p>
-                  <p class="decs">CVPR 2022 (<b>Oral Presentation</b>)</p>
-                  <div class="button">
-                    <a href="https://arxiv.org/abs/2107.14285">arXiv</a>
-                    <a
-                      id="adela-a"
-                      href="javascript:hideshow(document.getElementById('adela-a'),document.getElementById('adela'))"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="adela" style="font-size:14px; display: none">
-              @article{yang2021adela,
-                title={ADeLA: Automatic Dense Labeling with Attention for Viewpoint Adaptation in Semantic Segmentation},
-                author={Yang, Yanchao and Ren, Hanxiang and Wang, He and Shen, Bokui and Fan, Qingnan and Zheng, Youyi and Liu, C Karen and Guibas, Leonidas},
-                journal={arXiv preprint arXiv:2107.14285},
-                year={2021}
-              }
-            </p>
-          </pre> -->
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/28.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    HOI4D: A 4D Egocentric Dataset for Category-Level
-                    Human-Object Interaction
-                  </div>
-                  <p>
-                    Yunze Liu, Yun Liu, Che Jiang, Kangbo Lyu, Weikang Wan, Hao
-                    Shen, Boqiang Liang, Zhoujie Fu,
-                    <b>He Wang</b>, Li Yi<span>&#8224;</span>
-                  </p>
-                  <p class="decs">CVPR 2022</p>
-                  <div class="button">
-                    <a href="https://arxiv.org/pdf/2203.01577.pdf">arXiv</a>
-                    <a href="https://hoi4d.github.io/">Project</a>
-                    <a
-                      id="HOI4D-a"
-                      href="javascript:hideshow(document.getElementById('HOI4D-a'),document.getElementById('HOI4D'))"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="HOI4D" style="font-size:14px; display: none">
-              @article{liu2022hoi4d,
-                title={HOI4D: A 4D Egocentric Dataset for Category-Level Human-Object Interaction},
-                author={Liu, Yunze and Liu, Yun and Jiang, Che and Fu, Zhoujie and Lyu, Kangbo and Wan, Weikang and Shen, Hao and Liang, Boqiang and Wang, He and Yi, Li},
-                journal={arXiv preprint arXiv:2203.01577},
-                year={2022}
-              }
-            </p>
-          </pre> -->
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/29.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    Multi-Robot Active Mapping via Neural Bipartite Graph
-                    Matching
-                  </div>
-                  <p>
-                    Kai Ye*, Siyan Dong*, Qingnan Fan,
-                    <b>He Wang</b>, Li Yi, Fei Xia, Jue Wang, Baoquan Chen
-                  </p>
-                  <p class="decs">CVPR 2022</p>
-                  <div class="button">
-                    <a href="https://arxiv.org/pdf/2203.16319.pdf">arXiv</a>
-                    <a
-                      id="MultiRobotMap-a"
-                      href="javascript:hideshow(document.getElementById('MultiRobotMap-a'),document.getElementById('MultiRobotMap'))"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="MultiRobotMap" style="font-size:14px; display: none">
-              @article{ye2022multi,
-                title={Multi-Robot Active Mapping via Neural Bipartite Graph Matching},
-                author={Ye, Kai and Dong, Siyan and Fan, Qingnan and Wang, He and Yi, Li and Xia, Fei and Wang, Jue and Chen, Baoquan},
-                journal={arXiv preprint arXiv:2203.16319},
-                year={2022}
-              }
-            </p>
-          </pre> -->
-              <!-- <div class="selected-item">
-            <img class="lazy-load" src="./assets/30.png" alt="" />
-            <div class="item-right">
-              <div class="item-title">
-                CodedVTR: Codebook-based Sparse Voxel Transformer with Geometric
-                Guidance
-              </div>
-              <p>
-                Tianchen Zhao, Niansong Zhang, Xuefei Ning,
-                <b>He Wang</b>, Li Yi, Yu Wang
-              </p>
-              <p class="decs">CVPR 2022</p>
-              <div class="button">
-                <a href="https://arxiv.org/pdf/2203.09887.pdf">arXiv</a>
-                <a
-                  id="CodedVTR-a"
-                  href="javascript:hideshow(document.getElementById('CodedVTR-a'),document.getElementById('CodedVTR'))"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="CodedVTR" style="font-size:14px; display: none">
-              @article{zhao2022codedvtr,
-                title={CodedVTR: Codebook-based Sparse Voxel Transformer with Geometric Guidance},
-                author={Zhao, Tianchen and Zhang, Niansong and Ning, Xuefei and Wang, He and Yi, Li and Wang, Yu},
-                journal={arXiv preprint arXiv:2203.09887},
-                year={2022}
-              }
-            </p>
-          </pre> -->
-              <!-- <div class="selected-item">
-            <img class="lazy-load" src="./assets/31.png" alt="" />
-            <div class="item-right">
-              <div class="item-title">
-                Domain Adaptation on Point Clouds via Geometry-Aware Implicits
-              </div>
-              <p>
-                Yuefan Shen*, Yanchao Yang*, Mi Yan,
-                <b>He Wang</b>, Youyi Zheng, Leonidas J. Guibas
-              </p>
-              <p class="decs">CVPR 2022</p>
-              <div class="button">
-                <a href="https://arxiv.org/abs/2112.09343">arXiv</a>
-                <a
-                  id="DAGAI-a"
-                  href="javascript:hideshow(document.getElementById('DAGAI-a'),document.getElementById('DAGAI'))"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="DAGAI" style="font-size:14px; display: none">
-              @article{shen2021domain,
-                title={Domain Adaptation on Point Clouds via Geometry-Aware Implicits},
-                author={Shen, Yuefan and Yang, Yanchao and Yan, Mi and Wang, He and Zheng, Youyi and Guibas, Leonidas},
-                journal={arXiv preprint arXiv:2112.09343},
-                year={2021}
-              }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-leveraging-se-3-equivariance" data-publication-id="leveraging-se-3-equivariance">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/32.png"
@@ -5859,7 +5254,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-captra" data-publication-id="captra">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/33.png"
@@ -5897,54 +5294,16 @@
             <p id="captra" style="font-size:14px; display: none">
               @article{weng2021captra,
                 title={CAPTRA: CAtegory-level Pose Tracking for Rigid and Articulated Objects from Point Clouds},
-                author={Weng, Yijia and Wang, He and Zhou, Qiang and Qin, Yuzhe and Duan, Yueqi and Fan, Qingnan and 
+                author={Weng, Yijia and Wang, He and Zhou, Qiang and Qin, Yuzhe and Duan, Yueqi and Fan, Qingnan and
                         Chen, Baoquan and Su, Hao and Guibas, Leonidas J},
                 journal={arXiv preprint arXiv:2104.03437},
                 year={2021}
               }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-            <img class="lazy-load" src="https://oss-cn-beijing.galbot.com/online/blog/34.png" alt="" />
-            <div class="item-right">
-              <div class="item-title">
-                Single Image 3D Shape Retrieval via Cross-Modal Instance and
-                Category Contrastive Learning
-              </div>
-              <p>
-                Mingxian Lin, Jie Yang,
-                <b>He Wang</b>, Yu-Kun Lai, Rongfei Jia, Binqiang Zhao, Lin Gao
-              </p>
-              <p class="decs">ICCV 2021</p>
-              <div class="button">
-                <a
-                  href="https://openaccess.thecvf.com/content/ICCV2021/papers/Lin_Single_Image_3D_Shape_Retrieval_via_Cross-Modal_Instance_and_Category_ICCV_2021_paper.pdf"
-                  >Paper</a
-                >
-                <a
-                  href="https://openaccess.thecvf.com/content/ICCV2021/supplemental/Lin_Single_Image_3D_ICCV_2021_supplemental.pdf"
-                  >Supp.</a
-                >
-                <a
-                  id="retrievel-a"
-                  href="javascript:hideshow(document.getElementById('retrievel-a'),document.getElementById('retrievel'))"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="retrievel" style="font-size:14px; display: none">
-              @inproceedings{lin2021single,
-                title={Single Image 3D Shape Retrieval via Cross-Modal Instance and Category Contrastive Learning},
-                author={Lin, Ming-Xian and Yang, Jie and Wang, He and Lai, Yu-Kun and Jia, Rongfei and Zhao, Binqiang and Gao, Lin},
-                booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision},
-                pages={11405--11415},
-                year={2021}
-              }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-3dioumatch" data-publication-id="3dioumatch">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/35.png"
@@ -6178,7 +5537,9 @@
               }
             </p>
           </pre>
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-category-level-articulated-object-pose-estimation" data-publication-id="category-level-articulated-object-pose-estimation">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/41.png"
@@ -6218,52 +5579,9 @@
               }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-                <img
-                  class="lazy-load"
-                  src="https://oss-cn-beijing.galbot.com/online/blog/42.png"
-                  alt=""
-                />
-                <div class="item-right">
-                  <div class="item-title">
-                    SAPIEN: A SimulAted Part-based Interactive ENvironment
-                  </div>
-                  <p>
-                    Fanbo Xiang, Yuzhe Qin, Kaichun Mo, Yikuan Xia, Hao Zhu,
-                    Fangchen Liu, Minghua Liu, Hanxiao Jiang, Yifu Yuan,
-                    <b>He Wang</b>, Li Yi, Angel X. Chang, Leonidas J. Guibas,
-                    Hao Su<span>&#8224;</span>
-                  </p>
-                  <p class="decs">CVPR 2020 (<b>Oral Presentation</b>)</p>
-                  <div class="button">
-                    <a href="https://arxiv.org/abs/2003.08515">Paper</a>
-                    <a href="https://sapien.ucsd.edu/">Project</a>
-                    <a href="https://github.com/haosulab/SAPIEN-Release"
-                      >Code&Data</a
-                    >
-                    <a href="https://youtu.be/K2yOeJhJXzM">Demo</a>
-                    <a
-                      id="sapien-a"
-                      href="javascript:hideshow(document.getElementById('sapien-a'),document.getElementById('sapien'))"
-                      >bibtex</a
-                    >
-                  </div>
-                </div>
-              </div>
-              <pre>
-            <p id="sapien" style="font-size:14px; display: none">
-              @InProceedings{Xiang_2020_SAPIEN,
-                author={Xiang, Fanbo and Qin, Yuzhe and Mo, Kaichun and Xia, Yikuan and Zhu, Hao 
-                  and Liu, Fangchen and Liu, Minghua and Jiang, Hanxiao and Yuan, Yifu 
-                  and Wang, He and Yi, Li and Chang, Angel X. and Guibas, Leonidas J. and Su, Hao},
-                title={SAPIEN: A SimulAted Part-based Interactive ENvironment},
-                booktitle = {The IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
-                month={June},
-                year={2020}
-              }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-normalized-object-coordinate-space" data-publication-id="normalized-object-coordinate-space">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/43.png"
@@ -6323,40 +5641,9 @@
               }
             </p>
           </pre>
-              <!-- <div class="selected-item">
-            <img class="lazy-load" src="./assets/44.png" alt="" />
-            <div class="item-right">
-              <div class="item-title">
-                GSPN: Generative Shape Proposal Network for 3D Instance
-                Segmentation in Point Cloud
-              </div>
-              <p>
-                Li Yi, Wang Zhao,
-                <b>He Wang</b>, Minhyuk Sung, Leonidas J. Guibas
-              </p>
-              <p class="decs">CVPR 2019</p>
-              <div class="button">
-                <a href="https://arxiv.org/abs/1812.03320">Paper</a>
-                <a href="https://github.com/ericyi/GSPN">Code</a>
-                <a
-                  id="gspn-a"
-                  href="javascript:hideshow(document.getElementById('gspn-a'),document.getElementById('gspn'))"
-                  >bibtex</a
-                >
-              </div>
-            </div>
-          </div>
-          <pre>
-            <p id="gspn" style="font-size:14px; display: none">
-              @article{yi2018gspn,
-                title={GSPN: Generative Shape Proposal Network for 3D Instance Segmentation in Point Cloud},
-                author={Yi, Li and Zhao, Wang and Wang, He and Sung, Minhyuk and Guibas, Leonidas},
-                journal={arXiv preprint arXiv:1812.03320},
-                year={2018}
-              }
-            </p>
-          </pre> -->
-              <div class="selected-item">
+          </article>
+          <article class="publication-unit" id="publication-learning-a-generative-model" data-publication-id="learning-a-generative-model">
+<div class="selected-item">
                 <img
                   class="lazy-load"
                   src="https://oss-cn-beijing.galbot.com/online/blog/45.png"
@@ -6398,8 +5685,8 @@
                   </div>
                 </div>
               </div>
-            </div>
-          </details>
+          </article></div>
+          <button type="button" class="publications-more" aria-controls="publication-list" aria-expanded="false" hidden>Show More</button>
         </div>
       </div>
       <div class="modal">
@@ -6445,6 +5732,8 @@
       crossorigin="anonymous"
     ></script>
     <script src="./js/i18n.js"></script>
+    <script src="./js/publications-data.js"></script>
+    <script src="./js/publications.js"></script>
     <script>
       document
         .getElementById('link1')

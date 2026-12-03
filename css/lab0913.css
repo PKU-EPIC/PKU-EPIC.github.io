@@ -1340,79 +1340,12 @@ pre p {
   margin-right: 22px;
 }
 
-@keyframes slideDown {
-  from {
-    opacity: 0;
-    transform: translateY(-20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
 
-@keyframes slideUp {
-  from {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  to {
-    opacity: 0;
-    transform: translateY(-20px);
-  }
-}
 
-details.publications-toggle {
-  overflow: hidden;
-}
 
-details.publications-toggle[open] {
-  display: flex;
-  flex-direction: column;
-}
-
-details.publications-toggle > summary {
-  list-style: none;
-  cursor: pointer;
-  display: block;
-  text-align: right;
-  font-family: 'Lato', sans-serif;
-  font-size: 13px;
-  color: #2967ac;
-  font-weight: 400;
-  text-decoration: none;
-  margin-top: 10px;
-  padding: 0;
-  border: none;
-  background: none;
-  transition: color 0.2s ease;
-}
-
-details.publications-toggle[open] > summary {
-  order: 1;
-  font-size: 0;
-}
-
-details.publications-toggle[open] > summary::after {
-  content: 'Show Less';
-  font-size: 13px;
-}
-
-details.publications-toggle > summary:hover {
-  text-decoration: underline;
-  color: #2967ac;
-}
 
 #opportunities[data-lang='en'] b {
   font-weight: 400;
-}
-
-.hidden-publications {
-  animation: slideDown 0.4s ease-out forwards;
-}
-
-details.publications-toggle[open] .hidden-publications {
-  animation: slideDown 0.4s ease-out forwards;
 }
 
 /* Language switch */
@@ -1475,4 +1408,26 @@ html[data-lang='en'] .main-epic img {
   .main-selected .pub-video-link .pub-video {
     display: none;
   }
+}
+
+/* Publication view controls follow the existing academic card typography and accent. */
+.main-selected [hidden] { display: none !important; }
+.publications-controls { margin: 8px 0 28px; font-size: 14px; line-height: 1.8; }
+.publications-controls button,
+.publications-more { border: 0; padding: 0; background: transparent; color: var(--accent, #0066cc); font: inherit; cursor: pointer; }
+.publications-controls a { color: var(--accent, #0066cc); text-decoration: none; }
+.publications-controls button[aria-pressed='true'] { color: inherit; font-weight: 700; text-decoration: underline; }
+.publications-controls button:hover,
+.publications-controls a:hover,
+.publications-more:hover { text-decoration: underline; }
+.publications-controls button:focus-visible,
+.publications-controls a:focus-visible,
+.publications-more:focus-visible { outline: 2px solid var(--accent, #0066cc); outline-offset: 4px; }
+.publication-group-title { margin: 30px 0 22px; font-size: 16px; font-weight: 700; scroll-margin-top: 90px; }
+.publication-unit { scroll-margin-top: 90px; }
+.publications-more { display: block; margin: 12px 0 0 auto; font-size: 14px; }
+.publication-citation { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 768px) {
+  .publications-controls { font-size: 13px; margin-bottom: 22px; line-height: 1.9; }
+  .publication-group-title { font-size: 15px; margin: 26px 0 18px; }
 }

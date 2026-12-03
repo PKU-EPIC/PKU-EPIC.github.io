@@ -656,7 +656,8 @@ pre {
   position: relative;
   display: flex;
   flex-direction: column;
-  height: 145px;
+  min-height: 145px;
+  height: auto;
 }
 .main-selected .selected-item .item-title {
   font-family: 'Lato';
@@ -703,9 +704,13 @@ pre {
   font-weight: 700;
 }
 .main-selected .selected-item .button {
-  position: absolute;
-  bottom: 0;
-  left: 0;
+  /* Keep links below long titles and awards without overlap. */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 6px;
+  margin-top: auto;
+  padding-top: 10px;
 }
 .main-selected .selected-item .button a {
   display: inline-block;
@@ -718,22 +723,15 @@ pre {
   /* background: #ffffffb3; */
   /* border: 0.5px solid rgba(41, 103, 172, 1); */
   border-radius: 2px;
-  margin-right: 8px;
+  margin-right: 0;
   box-sizing: border-box;
 }
-.main-selected .selected-item .button a::after {
+.main-selected .selected-item .button a + a::before {
+  /* Spacing follows link order even when adjacent HTML tags have no whitespace. */
   content: '|';
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  top: 0;
-  color: #000;
-  right: -5px;
-  border-radius: 2px;
-}
-.main-selected .selected-item .button a:last-child::after {
-  content: '';
-  width: 0 !important;
+  display: inline-block;
+  margin-right: 6px;
+  color: #38393c;
 }
 .main-selected .selected-item .button a:hover {
   background: #bddcff4d;
@@ -1059,12 +1057,6 @@ pre p {
   .main-selected .selected-item .decs a {
     font-size: 0.1rem;
   }
-  .main-selected .selected-item .button {
-    display: flex;
-    position: relative;
-    display: flex;
-    flex-wrap: wrap;
-  }
   .main-selected .selected-item {
     margin-top: 0.22rem;
   }
@@ -1073,13 +1065,9 @@ pre p {
   }
   .main-selected .selected-item .button a {
     margin-bottom: 0.07rem;
-    padding: 0 0.09rem;
     height: 0.25rem;
     line-height: 0.25rem;
     font-size: 0.11rem;
-    border: 0.5px solid rgba(41, 103, 172, 1);
-    border-radius: 0.02rem;
-    margin-right: 0.08rem;
   }
   #opportunities {
     padding-bottom: 0.6rem;
@@ -1426,7 +1414,18 @@ html[data-lang='en'] .main-epic img {
 .publication-group-title { margin: 30px 0 22px; font-size: 16px; font-weight: 700; scroll-margin-top: 90px; }
 .publication-unit { scroll-margin-top: 90px; }
 .publications-more { display: block; margin: 12px 0 0 auto; font-size: 14px; }
-.publication-citation { white-space: pre-wrap; overflow-wrap: anywhere; }
+/* Match citation wrapping and alignment on desktop and mobile. */
+.publication-unit .publication-citation {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.publication-unit .publication-citation p {
+  margin: 0;
+  max-width: 100%;
+  white-space: inherit;
+}
 @media (max-width: 768px) {
   .publications-controls { font-size: 13px; margin-bottom: 22px; line-height: 1.9; }
   .publication-group-title { font-size: 15px; margin: 26px 0 18px; }

@@ -1414,17 +1414,30 @@ html[data-lang='en'] .main-epic img {
 .publication-group-title { margin: 30px 0 22px; font-size: 16px; font-weight: 700; scroll-margin-top: 90px; }
 .publication-unit { scroll-margin-top: 90px; }
 .publications-more { display: block; margin: 12px 0 0 auto; font-size: 14px; }
-/* Match citation wrapping and alignment on desktop and mobile. */
+/* Keep HTML indentation outside code from becoming visible citation whitespace. */
 .publication-unit .publication-citation {
   display: block;
+  margin: 12px 0 24px;
+  padding: 0;
+  text-align: left;
+  white-space: normal;
+}
+/* Citation text owns its whitespace and wraps long fields within the page width. */
+.publication-unit .publication-citation code {
+  margin: 0;
+  max-width: 100%;
+  font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   word-break: normal;
 }
-.publication-unit .publication-citation p {
-  margin: 0;
-  max-width: 100%;
-  white-space: inherit;
+@media (max-width: 768px) {
+  .publication-unit .publication-citation code {
+    font-size: 12px;
+  }
 }
 @media (max-width: 768px) {
   .publications-controls { font-size: 13px; margin-bottom: 22px; line-height: 1.9; }

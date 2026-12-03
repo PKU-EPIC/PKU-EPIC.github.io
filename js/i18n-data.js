@@ -14,6 +14,9 @@ var I18N_LANG_DATA = {
         '<img class="lazy-load" src="./assets/logo.png" alt="" />具身感知与交互实验室由王鹤博士创立并领导，专注于三维视觉感知与机器人技术研究。实验室聚焦于具身机器人在复杂三维环境中的感知与交互难题，致力于开发具有高度泛化能力与可扩展性的机器人视觉与控制系统。',
     },
     swiper: {
+      // RoboPSer caption supplied for the homepage video showcase.
+      slide13:
+        'RoboPSer，攻克灵巧手转笔世界级难题！机器人精通十种不同转笔技巧，转速提升近三倍，500 次真机实验，平均成功率 98%',
       slide1:
         '2026年2月9日，习近平总书记在北京调研接见银河通用创始人王鹤，Galbot G1 展示进展。',
       slide2:
@@ -39,6 +42,9 @@ var I18N_LANG_DATA = {
         '全球首个具备自主学习能力的人形机器人Galbot ET1 ，搭载银河通用自研的物理世界原生智能体AstraBrain-Agent，可实时观察周围环境、理解语言指令，并动态规划自身行为和动作序列。',
     },
     swiperPhone: {
+      // RoboPSer caption supplied for the homepage video showcase.
+      slide13:
+        'RoboPSer，攻克灵巧手转笔世界级难题！机器人精通十种不同转笔技巧，转速提升近三倍，500 次真机实验，平均成功率 98%',
       slide1:
         '<a href="https://mp.weixin.qq.com/s/rUBVh4CJnax_vmlMP1Pegg">2026年2月9日，习近平总书记在北京调研接见银河通用创始人王鹤，Galbot G1 展示进展。</a>',
       slide2:
@@ -273,6 +279,9 @@ var I18N_LANG_DATA = {
         '<img class="lazy-load" src="./assets/logo.png" alt="" />Embodied Perception and InteraCtion (EPIC) Lab, founded and led by Dr  He Wang, specializes in 3D visual perception and robotics. The lab focuses on the challenges of perception and interaction for embodied robots in complex 3D environments. Its research aims to develop highly generalizable and scalable robotic vision and control systems.',
     },
     swiper: {
+      // RoboPSer caption supplied for the homepage video showcase.
+      slide13:
+        'RoboPSer: Tackling the long-standing challenge of robotic pen spinning. Robots master ten distinct pen-spinning techniques, achieving nearly three times the spinning speed of prior related work and a 98% average success rate across 500 real-robot trials.',
       slide1:
         'On February 9, 2026, President Xi Jinping visited Beijing and met with Prof. He Wang, where Galbot G1 demonstrated its latest progress.',
       slide2:
@@ -299,6 +308,9 @@ var I18N_LANG_DATA = {
         'Galbot ET1, the world’s first self-learning humanoid robot, is equipped with Galbot’s self-developed physical-world-native intelligent agent, AstraBrain-Agent, enabling it to perceive its environment in real time, comprehend verbal commands, and dynamically plan behaviors and action sequences.',
     },
     swiperPhone: {
+      // RoboPSer caption supplied for the homepage video showcase.
+      slide13:
+        'RoboPSer: Tackling the long-standing challenge of robotic pen spinning. Robots master ten distinct pen-spinning techniques, achieving nearly three times the spinning speed of prior related work and a 98% average success rate across 500 real-robot trials.',
       slide1:
         '<a href="https://mp.weixin.qq.com/s/rUBVh4CJnax_vmlMP1Pegg">On February 9, 2026, President Xi Jinping visited Beijing and met with Prof. He Wang, where Galbot G1 demonstrated its latest progress.</a>',
       slide2:

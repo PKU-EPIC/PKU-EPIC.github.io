@@ -680,7 +680,19 @@ pre {
   font-weight: 400;
   margin-top: 3px;
 }
-.main-selected .selected-item p.red {
+/* Venues and distinctions share a row when space permits; narrow layouts wrap naturally. */
+.main-selected .selected-item p.publication-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 4px;
+  text-align: left;
+}
+.main-selected .selected-item .publication-venue {
+  max-width: 100%;
+}
+.main-selected .selected-item .publication-meta > .red {
+  max-width: 100%;
   color: #ff0000;
 }
 .main-selected .selected-item p b {
@@ -1045,9 +1057,6 @@ pre p {
   .main-selected .selected-item p {
     font-size: 0.09rem;
     line-height: normal;
-  }
-  .main-selected .selected-item p.red {
-    color: #ff0000;
   }
   .main-selected .selected-item .decs {
     font-size: 0.1rem;

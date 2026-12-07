@@ -203,7 +203,7 @@ window.PUBLICATIONS_DATA = {
     {
       "id": "cl3r",
       "sheetTitle": "CL3R",
-      "fullTitle": "CL3R: 3D Reconstruction and Contrastive Learning for Enhanced Robotic Manipulation Representations",
+      "fullTitle": "CLAR: Learning 3D Representations for Robotic Manipulation by Fusing Masked Reconstruction with Multi-Level Contrastive Alignment",
       "selected": false,
       "year": "2026",
       "topic": "3D Vision & Geometry",
@@ -317,11 +317,12 @@ window.PUBLICATIONS_DATA = {
       "topic": "Dexterous Hands",
       "sheetRow": 34
     },
+    // 2026-12-07：根据主页展示要求，将 DyWA 加入精选论文。
     {
       "id": "dywa",
       "sheetTitle": "DyWA",
       "fullTitle": "DyWA: Dynamics-adaptive World Action Model for Generalizable Non-prehensile Manipulation",
-      "selected": false,
+      "selected": true,
       "year": "2025",
       "topic": "Manipulation",
       "sheetRow": 35
